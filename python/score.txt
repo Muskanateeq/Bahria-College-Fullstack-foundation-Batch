@@ -1,0 +1,2 @@
+students: 50
+Amna: 60
